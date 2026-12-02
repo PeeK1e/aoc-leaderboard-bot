@@ -1,7 +1,7 @@
 # STEP 1 - Build the binary
 
 # use the golang image as build image
-FROM docker.io/golang:1.23.2 AS builder
+FROM docker.io/golang:1.27.4 AS builder
 
 # build arguments in order to reuse it for arm containers
 ARG GOOS=linux
