@@ -5,10 +5,9 @@ This is an Bot that scrapes a private Leaderboard and sends a notification throu
 | CLI Flag       | Description                          | Environment Variable | Required | Default Value       |
 |----------------|--------------------------------------|----------------------|----------|---------------------|
 | `-u`           | URL of the leaderboard               | `AOC_URL`            | Yes      |                     |
-| `-c`           | Cookie for authentication            | `AOC_COOKIE`         | Yes      |                     |
+| `-w`           | Webhook URL to send star information | `AOC_WEBHOOK_URL`    | Yes      |                     |
 | `-l`           | Debug level (DEBUG/INFO/WARN/ERROR)  | `AOC_LOG`            | No       | INFO                |
 | `-f`           | path of the leaderboard file         | `AOC_DB_PATH`        | No       | `./leaderboard.json`|
-| `-w`           | Webhook URL to send star information | `AOC_WEBHOOK_URL`    | Yes      |                     |
 
 ## Where do I get the Info?
 

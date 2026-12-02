@@ -26,7 +26,7 @@ func main() {
 	}
 
 	for {
-		if err := scrape.Scrape(c.GetUrl(), c.GetCookieToken()); err != nil {
+		if err := scrape.Scrape(c.GetUrl()); err != nil {
 			log.Error("Error scraping the Leader Board", "err", err)
 		}
 

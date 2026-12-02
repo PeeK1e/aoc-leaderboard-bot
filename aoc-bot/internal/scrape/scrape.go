@@ -5,19 +5,12 @@ import (
 	"net/http"
 )
 
-func Scrape(url string, cookie string) error {
+func Scrape(url string) error {
 	c := &http.Client{}
 	req, err := http.NewRequest(http.MethodGet, url, nil)
 	if err != nil {
 		return err
 	}
-
-	ck := http.Cookie{
-		Name:  "session",
-		Value: cookie,
-	}
-
-	req.AddCookie(&ck)
 
 	r, err := c.Do(req)
 	if err != nil {

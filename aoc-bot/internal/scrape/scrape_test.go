@@ -19,7 +19,7 @@ func TestScraper(t *testing.T) {
 	}))
 	defer server.Close()
 
-	if err := Scrape(server.URL, ""); err != nil {
+	if err := Scrape(server.URL); err != nil {
 		t.Error(err)
 	}
 }
@@ -35,7 +35,7 @@ func TestSaveAndLoad(t *testing.T) {
 
 	path := fmt.Sprintf("%s/store.json", t.TempDir())
 
-	if err := Scrape(server.URL, ""); err != nil {
+	if err := Scrape(server.URL); err != nil {
 		t.Error(err)
 	}
 
