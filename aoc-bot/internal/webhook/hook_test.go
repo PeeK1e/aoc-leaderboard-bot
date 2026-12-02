@@ -38,7 +38,7 @@ func TestPostEmbed(t *testing.T) {
 		t.Fatal(err)
 	}
 
-	sendNotification(embed)
+	err = sendNotification(embed)
 	if err != nil {
 		t.Error(err)
 	}

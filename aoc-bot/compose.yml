@@ -1,0 +1,6 @@
+services:
+  aoc:
+    image: localhost/aoc-bot:latest
+    build:
+      context: .
+      dockerfile: build/package/docker/aocbot/Dockerfile
