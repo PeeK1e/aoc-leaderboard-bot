@@ -11,8 +11,8 @@ import (
 func createEmbed(s star) (string, error) {
 	const tmpl = `{
 		"embeds": [{
-			"title": "{{ .Name }} achieved new star(s)! ⭐",
-			"description": "**They solved Day {{ .Day }}'s puzzle with {{ .Amount }} Stars!**",
+			"title": "{{ .Name }} solved a puzzle!",
+			"description": "**They solved day {{ .Day }} with {{ .Amount }} star(s)**",
 			"timestamp": "{{ convert .Ts }}"
 		}]
 	}`
