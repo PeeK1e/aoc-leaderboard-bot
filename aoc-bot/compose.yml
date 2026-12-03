@@ -7,3 +7,5 @@ services:
     environment:
       - AOC_URL=https://leaderborad.json?view_key=key
       - AOC_WEBHOOK_URL=https://discord.com/api/webhooks/channel/token
+    volumes:
+      - "./data:/data"

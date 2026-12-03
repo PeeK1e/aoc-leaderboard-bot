@@ -17,7 +17,7 @@ func New() Config {
 	c := Config{
 		URL:          kingpin.Flag("url", "url of the leaderboard").Required().Short('u').Envar("AOC_URL").String(),
 		DebugLevel:   kingpin.Flag("debug-level", "set the debug level you need").Short('l').Envar("AOC_LOG").Default("INFO").Enum("DEBUG", "INFO", "WARN", "ERROR"),
-		DatabasePath: kingpin.Flag("save-file", "path of the leaderboard file").Short('f').Envar("AOC_DB_PATH").Default("./leaderboard.json").String(),
+		DatabasePath: kingpin.Flag("save-file", "path of the leaderboard file").Short('f').Envar("AOC_DB_PATH").Default("./data/leaderboard.json").String(),
 		WebHookUrl:   kingpin.Flag("webhook-url", "webhook to send the star info to").Required().Envar("AOC_WEBHOOK_URL").Short('w').String(),
 	}
 
