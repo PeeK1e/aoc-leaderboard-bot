@@ -7,7 +7,7 @@ This is an Bot that scrapes a private Leaderboard and sends a notification throu
 | `-u`           | URL of the leaderboard               | `AOC_URL`            | Yes      |                     |
 | `-w`           | Webhook URL to send star information | `AOC_WEBHOOK_URL`    | Yes      |                     |
 | `-l`           | Debug level (DEBUG/INFO/WARN/ERROR)  | `AOC_LOG`            | No       | INFO                |
-| `-f`           | path of the leaderboard file         | `AOC_DB_PATH`        | No       | `./leaderboard.json`|
+| `-f`           | path of the leaderboard file         | `AOC_DB_PATH`        | No       | `./data/leaderboard.json`|
 
 ## Where do I get the Info?
 
